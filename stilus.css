@@ -1,0 +1,52 @@
+h1{
+    text-align: center;
+    padding-top: 15px;
+}
+
+body{
+            background-image: url('hatterem1.jpg');
+        }
+
+.jobb img{
+    float: right;
+    height: 80px;
+    width: auto;
+}
+
+
+body{
+    color:white;
+
+}
+
+#fotartalom{
+    background-color: #2F4F4E;
+    width: 85%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 40px;
+}
+
+div, h2{
+    clear:both;
+
+}
+
+#bal img{
+    float: left;
+    height: 80px;
+    width: auto;
+}
+
+
+
+img{
+    border: double 4px;
+    padding: 2px;
+}
+
+#fotartalom div{
+    border-bottom: 1px white dotted;
+    height: 100px;
+}
